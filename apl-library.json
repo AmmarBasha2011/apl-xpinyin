@@ -1,0 +1,20 @@
+{
+  "name": "xpinyin",
+  "package": "xpinyin",
+  "version": "1.0.0",
+  "title": "مكتبة xpinyin — مكتبة xpinyin للغة APL للغة APL",
+  "description": "مكتبة xpinyin للغة APL. كلمات عربية للغة APL تلف حزمة xpinyin.",
+  "entry": "xpinyin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xpinyin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xpinyin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xpinyin"
+}
